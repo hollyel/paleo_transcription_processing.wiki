@@ -1,12 +1,12 @@
 When editing or adding a column based on the values in another column it is important to distinguish between a null value and a populated cell. Many scripts used for these types of edits include if/then/else statements to account for this distinction. 
 
-## Edit column -> Add column based on this column
+## Edit column -> Add column based on this column  
 
-Adding columns that are dependent on other column values with Jython/Python:
-`if value is not None:
-    return "[insert value]" 
-else:
-    return None`
+Adding columns that are dependent on other column values with Jython/Python:  
+`if value is not None:  
+    return "[insert value]"   
+else:  
+    return None`  
 
 ## Edit cells -> Transform
 Concatenating one column into another column with added strings between cell values. 
