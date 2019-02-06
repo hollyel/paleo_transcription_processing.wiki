@@ -1,4 +1,4 @@
-## **Edit column -> Add column based on this column**
+## Edit column -> Add column based on this column
 
 Adding columns that are dependent on other column values with Jython/Python:
 
