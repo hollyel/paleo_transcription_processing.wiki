@@ -2,7 +2,7 @@
 
 Adding columns that are dependent on other column values with Jython/Python:
 
-if value is not None:
-    return "[insert value]"
-else:
-    return None
+`if value is not None:`
+    `return "[insert value]"`
+`else:`
+    `return None`
