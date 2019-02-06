@@ -3,10 +3,10 @@ When editing or adding a column based on the values in another column it is impo
 ## Edit column -> Add column based on this column
 
 Adding columns that are dependent on other column values with Jython/Python:
-    `if value is not None:`
-        `return "[insert value]"` 
-    `else:`
-        `return None`
+    `if value is not None:
+        return "[insert value]" 
+    else:
+        return None`
 
 ## Edit cells -> Transform
 Concatenating one column into another column with added strings between cell values. 
