@@ -13,8 +13,8 @@ Concatenating one column into another column with added strings between cell val
 `if(isNull(cells["_column1_"]), null ,"Added text " + cells["_column1_"].value) + if(isNull(cells["_column2_"]), " ","Added text 2" + cells["_column2_"].value)`
 
 Breakdown:
-if(isNull(cells["_column1_"]) <- looking for null values in column1
-, null, <- if cell in column1 is null, make value null
-"Added text " + cells["_column1_"].value) <- if cell in column1 is populated, make value "Added text" + the existing value
-+ if (isNull(cells["_column2_"]) <- add information from column2 using the same process to check and act on null values
+if(isNull(cells["_column1_"]) <- looking for null values in column1  
+, null, <- if cell in column1 is null, make value null  
+"Added text " + cells["_column1_"].value) <- if cell in column1 is populated, make value "Added text" + the existing value  
++ if (isNull(cells["_column2_"]) <- add information from column2 using the same process to check and act on null values  
 .....
