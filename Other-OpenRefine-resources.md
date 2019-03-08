@@ -1,0 +1,1 @@
+Useful [regular expression in OpenRefine cheat sheet](https://gist.github.com/pmgreen/6e133c5dcde65762d29c)
